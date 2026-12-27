@@ -23,3 +23,5 @@ Monisha.M
 
 B.Tech Artificial Intelligence and Data Science  
 Mar Ephraem College of Engineering and Technology
+## Project Screenshot
+![Student Management System](screenshot.png)
